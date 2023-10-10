@@ -1,3 +1,4 @@
+# Testen
 Tot slot heb ik de website getest, ik heb gekeken of alles goed werkte zoals ik het wilde en ook heb ik het op een kleiner scherm getest, computer maar ook een 4k scherm. Dit zag er allemaal best prima uit omdat ik daar al rekening mee had gehouden bij het maken van de webpagina.
 
 <img width="365" alt="image" src="https://github.com/driezie/the-client-website/assets/80174866/116f8c2b-84e6-453b-b253-d5f6b3e1b78d">
